@@ -44,8 +44,8 @@ constructor(
   open class Element
   @JvmOverloads
   constructor(
-      var caption: List<PageProperty.RichText>? = null,
-      var richText: List<PageProperty.RichText>? = null,
+      val caption: List<PageProperty.RichText>? = null,
+      val richText: List<PageProperty.RichText>? = null,
       val language: String? = null,
   )
 }
